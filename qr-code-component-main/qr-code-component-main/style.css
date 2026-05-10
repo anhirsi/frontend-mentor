@@ -1,0 +1,74 @@
+*{
+    font-family: 'roboto', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+:root{
+    /** Color pick-ups
+    Slate
+    */
+    --Slate-900: #1F314F;
+    --Slate-500: #68778D;
+    --Slate-300: #D5E1EF;
+    --White: #FFFFFF;
+
+    /** Typogrophy */
+
+    /** Text Preset 1 */
+    --text-outfit-bold: 22px;
+    --line-height-bold: 120%;
+    --letter-spacing-bold: 0px;
+
+    /** Text Preset 2 */
+    --text-outfit-regular:15px;
+    --line-height-regular: 140%;
+    --letter-spacing-regular: 0.2px;
+
+    /** Spacing */
+    --spacing-500: 40px;
+    --spacing-300: 30px;
+    --spacing-200: 16px;
+
+}
+h1{
+    font-size: var(--text-outfit-bold);
+    line-height: var(--line-height-bold);
+    letter-spacing: var(--letter-spacing-bold);
+}
+p{
+    letter-spacing: var(--letter-spacing-regular);
+}
+img {
+    width: 288px;
+    height: 288px;
+    border-radius: 1rem;
+}
+h1,p{
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.container {
+    width: 80%;
+    height: 80vh;
+    background-color: var(--Slate-300);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5% auto;
+    box-shadow: 5px 5px 25px 0 rgb(179, 179, 179);
+    
+}
+.card {
+    width: 350px;
+    background-color: var(--White);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: var(--spacing-300);
+    border-radius: 1rem;
+
+}
